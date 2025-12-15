@@ -30,3 +30,6 @@ vendor/
 
 # MacOS
 .DS_Store
+
+pkg/apis/netmonkcontroller/v1alpha1/zz_generated.deepcopy.go
+pkg/generated/
